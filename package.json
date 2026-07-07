@@ -1,0 +1,16 @@
+{
+  "name": "warehouse-management-system",
+  "version": "1.0.0",
+  "description": "A full-stack Warehouse Management System with React frontend and Node.js backend",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["warehouse", "inventory", "management", "react", "nodejs"],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
